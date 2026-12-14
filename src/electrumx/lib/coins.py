@@ -1293,10 +1293,9 @@ class Dash(Coin):
     RPC_PORT = 9998
     PEERS = [
         'electrum.dash.org s t',
-        'electrum.masternode.io s t',
-        'electrum-drk.club s t',
-        'dashcrypto.space s t',
-        'electrum.dash.siampm.com s t',
+        'bch.reichster.de s60002 t60001',
+        'electrum1.cipig.net s20061 t10061',
+        'electrum2.cipig.net s20061 t10061',
     ]
     SESSIONCLS = DashElectrumX
     DAEMON = daemon.DashDaemon
